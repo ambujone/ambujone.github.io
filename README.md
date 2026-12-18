@@ -1,95 +1,34 @@
-# Ambuj Agrawal
+# Ambuj A.
 
-**Head of AI Initiatives at Third Bridge Group Limited**
+**I make big AI work on small computers and I publish the proof.**
 
-London, England, United Kingdom
+London, UK · [GitHub](https://github.com/ambujone) · [X](https://x.com/ambujone) · [LinkedIn](https://www.linkedin.com/in/ambujaa/)
 
-## Professional Overview
+## What I work on now
 
-Ambuj Agrawal is a distinguished technology leader and innovator at the intersection of artificial intelligence and workflow automation. As Head of AI Initiatives at Third Bridge Group Limited, he leads AI initiatives at the market-leading global investment research firm that serves over 1,000 investment firms with a team of 1,200+ employees across eight offices.
+I work on compilers and AI.
 
-With over 16 years of experience in technical and functional domains, Ambuj specializes in building products and frameworks across various AI and ML technologies.
+I built [frugl](https://github.com/ambujone/frugl), an open-source language and compiler that trains AI models on your own computer. Its add-on [promptjit](https://github.com/ambujone/promptjit) moves work from a big AI to your own small one.
 
-## Current Roles \& Responsibilities
+I also fix compiler bugs upstream. More than 20 of my fixes are merged in LLVM and Julia. Others are in Nous Research's Hermes Agent, Astral's ty and IREE.
 
-**Head of AI Initiatives - Third Bridge Group Limited** (2021 - Present)
+## Before this
 
-- Leading AI transformation at a global investment research firm
-- Developing AI strategies for investment decision-making platforms
+- **Head of AI Initiatives, Third Bridge** (2021–2026): RAG search over 65,000+ company records that cut research time by an estimated 55%. Agent observability that cut incident investigation time by 70%. Co-inventor of a patented value-chain graph.
+- **Founder, GenMB** (2026): an AI app builder with a multi-stage LLM code-generation pipeline. It reached 95% first-generation success. GenMB's assets were acquired.
+- **Founder and CEO, ZappyAI** (2017–2021): process-mining ML taken from prototype to 8 enterprise clients.
+- **Front Office Developer, Citi** (2016–2017): a real-time pricing and risk engine for multi-asset derivatives.
+- **LLVM Compiler Engineer, Blu Wireless** (2015): a MIPS cross-compiler with custom instructions on the LLVM backend and Clang front end.
 
-**Founder and CEO - ToGenAI** (2024)
+## Patent, books and awards
 
-- Founded company focused on AI safety and alignment
-- Developing solutions to ensure AI develops safely and beneficially for humanity
-
-**Startup Mentor - Startup World Cup** (2025)
-
-- Mentoring startups in the world's \#1 startup pitch competition
-- Supporting emerging technology companies globally
-
-
-## Notable Achievements
-
-**Awards \& Recognition:**
-
-- Multiple innovation awards from prestigious institutions including Citibank, Imperial College London, Ministry of Justice UK, and Bristol University
-- One of the youngest recipients of the "Exceptional Talent Visa in Digital Technology" by the UK Government for expertise in Compiler Design and Machine Learning
-
-**Leadership Experience:**
-
-- Worked in the role of CEO and CTO for a variety of startups
-- Experienced GTM leader for SAAS product and startups 
-- Led multiple parallel initiatives with managers, independent contributors, and consultants
-
-**Technical Accomplishments:**
-
-- Developed high performance communication programming language using LLVM complier architecture
-- Developed end to end process automation platforms for large financial services clients
-- Created analytics frameworks for real-time banking fraud detection and e-commerce platforms
-
-
-## Published Works
-
-**Latest Publication:**
-"LLM Development and AI Ethics: A guide to AI safety, governance, generative AI, LLM, prompt engineering and AGI" (2025)
-
-- 236-page comprehensive guide covering foundational AI concepts to cutting-edge LLMs
-- Focuses on AI safety initiatives, governance frameworks, and ethical AI development
-- Available globally via Amazon with Kindle version
-
-**Previous Works:**
-
-- Author of books on enterprise automation using Python
-- Author of "No Code AI"
-
-
-## Speaking Engagements
-
-Ambuj has been one of the youngest speakers at major international conferences:
-
-- Money2020 Europe
-- Fin.Techsummit Europe
-- Future of Work Summit London
-- Automation Summit Paris
-
-His speaking topics primarily focus on "Automation and Future of Work" and AI-related themes.
-
-## Expertise Areas
-
-- Artificial Intelligence \& Machine Learning
-- AI Safety \& Alignment
-- Enterprise Automation
-- Compiler Design
-- Large Language Models (LLMs)
-- Prompt Engineering
-- AI Governance \& Ethics
-- Investment Technology
-- Agile Methodologies (Kanban, XP, BDD, TDD, Scrum)
-
-
-## Industry Impact
-
-In recent years, Ambuj has collaborated with CXOs to drive business success by developing mid and long-term product strategies, leveraging cutting-edge engineering innovations to achieve key performance indicators while seamlessly managing engineering and research organizations. His diverse experience spans industries from banking to telecoms to Media \& Content Platforms.
+- U.S. patent [US12242521B2](https://patents.google.com/patent/US12242521B2/en), *Dynamic interactive graphing for attributes* (co-inventor)
+- Books: [*Building Software with Vibe Coding*](https://www.amazon.com/dp/9378544320) (2026), [*LLM Development and AI Ethics*](https://www.amazon.com/dp/B0F3CCLTBB) (2025), [*No-Code Artificial Intelligence*](https://www.amazon.com/dp/9355513496) (2023) and [*Enterprise Automation with Python*](https://www.amazon.com/dp/935551137X) (2022)
+- Winner, Localhost On-Device Agent Competition (2026) and OpenClaw Buildathon (2026)
+- UK Exceptional Talent Visa in Digital Technology for machine learning and compiler design
+- Most Disruptive Award from the UK Ministry of Justice
+- University of Bristol, BEng Computer Science and Electronics: First Class Honours and ranked first in the course
+- Speaker, Money20/20 Europe (2019)
 
 ## Projects
 
