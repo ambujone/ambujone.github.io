@@ -1,0 +1,41 @@
+{% if page.url == "/" %}
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Person",
+   "@id": "https://ambujone.github.io/#person",
+   "name": "Ambuj A.",
+   "url": "https://ambujone.github.io/",
+   "image": "https://avatars.githubusercontent.com/u/3649744?v=4",
+   "sameAs": ["https://github.com/ambujone"]
+  },
+  {
+   "@type": "SoftwareSourceCode",
+   "name": "frugl",
+   "description": "Train your own AI model on your laptop.",
+   "url": "https://ambujone.github.io/frugl/",
+   "codeRepository": "https://github.com/ambujone/frugl",
+   "author": {"@id": "https://ambujone.github.io/#person"}
+  },
+  {
+   "@type": "SoftwareSourceCode",
+   "name": "promptjit",
+   "description": "An add-on for frugl that moves the work that repeats from a big AI to a small AI that you own.",
+   "url": "https://ambujone.github.io/promptjit/",
+   "codeRepository": "https://github.com/ambujone/promptjit",
+   "author": {"@id": "https://ambujone.github.io/#person"}
+  },
+  {
+   "@type": "SoftwareSourceCode",
+   "name": "frugl-chess",
+   "description": "A chess AI trained from scratch with frugl that plays in your browser.",
+   "url": "https://ambujone.github.io/frugl-chess/",
+   "codeRepository": "https://github.com/ambujone/frugl-chess",
+   "author": {"@id": "https://ambujone.github.io/#person"}
+  }
+ ]
+}
+</script>
+{% endif %}
