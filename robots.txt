@@ -1,3 +1,7 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://ambujone.github.io/sitemap.xml
 Sitemap: https://ambujone.github.io/frugl/sitemap.xml
+Sitemap: https://ambujone.github.io/promptjit/sitemap.xml
+Sitemap: https://ambujone.github.io/frugl-chess/sitemap.xml
