@@ -1,0 +1,14 @@
+# Ambuj A.
+
+> Ambuj A. works on compilers and AI. He makes frugl and its add-on promptjit. frugl is an open-source language and compiler for training AI models.
+
+## Projects
+
+- [frugl](https://ambujone.github.io/frugl/): train your own AI model on your laptop. [Source on GitHub](https://github.com/ambujone/frugl) and [its llms.txt](https://ambujone.github.io/frugl/llms.txt)
+- [promptjit](https://ambujone.github.io/promptjit/): an add-on for frugl that moves the work that repeats from a big AI to a small AI that you own. [Source on GitHub](https://github.com/ambujone/promptjit) and [its llms.txt](https://ambujone.github.io/promptjit/llms.txt)
+- [frugl-chess](https://ambujone.github.io/frugl-chess/): a chess AI trained from scratch with frugl. It is 31 MB and runs in your browser. [Source on GitHub](https://github.com/ambujone/frugl-chess) and [its llms.txt](https://ambujone.github.io/frugl-chess/llms.txt)
+
+## Optional
+
+- [About Ambuj A.](https://ambujone.github.io/): background and work history
+- [GitHub profile](https://github.com/ambujone)
