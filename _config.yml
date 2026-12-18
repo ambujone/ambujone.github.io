@@ -1,0 +1,15 @@
+title: Ambuj A.
+description: Ambuj A. works on compilers and AI. He makes frugl and its add-on promptjit. frugl is an open-source language and compiler for training AI models.
+url: https://ambujone.github.io
+lang: en
+twitter:
+  card: summary
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: https://avatars.githubusercontent.com/u/3649744?v=4
+  - scope:
+      path: README.md
+    values:
+      title: Ambuj A.
