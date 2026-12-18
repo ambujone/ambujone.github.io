@@ -91,3 +91,8 @@ His speaking topics primarily focus on "Automation and Future of Work" and AI-re
 
 In recent years, Ambuj has collaborated with CXOs to drive business success by developing mid and long-term product strategies, leveraging cutting-edge engineering innovations to achieve key performance indicators while seamlessly managing engineering and research organizations. His diverse experience spans industries from banking to telecoms to Media \& Content Platforms.
 
+## Projects
+
+- [frugl](https://ambujone.github.io/frugl/): train your own AI model on your laptop. [Source on GitHub](https://github.com/ambujone/frugl)
+- [promptjit](https://ambujone.github.io/promptjit/): an add-on for frugl that moves the work that repeats from a big AI to a small AI that you own. [Source on GitHub](https://github.com/ambujone/promptjit)
+- [frugl-chess](https://ambujone.github.io/frugl-chess/): a chess AI trained from scratch with frugl that plays in your browser. [Source on GitHub](https://github.com/ambujone/frugl-chess)
