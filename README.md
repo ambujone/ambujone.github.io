@@ -15,7 +15,7 @@ I also fix compiler bugs upstream. More than 20 of my fixes are merged in LLVM a
 ## Before this
 
 - **Head of AI Initiatives, Third Bridge** (2021–2026): RAG search over 65,000+ company records that cut research time by an estimated 55%. Agent observability that cut incident investigation time by 70%. Co-inventor of a patented value-chain graph.
-- **Founder, GenMB** (2026): an AI app builder with a multi-stage LLM code-generation pipeline. It reached 95% first-generation success. GenMB's assets were acquired.
+- **Founder, GenMB** (2026): an AI app builder with a multi-stage LLM code-generation pipeline. It reached 95% first-generation success.
 - **Founder and CEO, ZappyAI** (2017–2021): process-mining ML taken from prototype to 8 enterprise clients.
 - **Front Office Developer, Citi** (2016–2017): a real-time pricing and risk engine for multi-asset derivatives.
 - **LLVM Compiler Engineer, Blu Wireless** (2015): a MIPS cross-compiler with custom instructions on the LLVM backend and Clang front end.
